@@ -74,7 +74,11 @@
           <li><a href="#features" data-i18n="nav.features">Features</a></li>
           <li><a href="#segments" data-i18n="nav.who">Who it is for</a></li>
           <li><a href="#pricing"  data-i18n="nav.plans">Plans</a></li>
-          <li><a href="#faq"      data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#app"      data-i18n="nav.app">Mobile app</a></li>
+          <!-- Preguntas queda en el pie y en el menu movil: en escritorio no
+               entraba junto a "App movil" e "Iniciar sesion". -->
+          <li class="nav-only-mobile"><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li class="nav-only-mobile"><a data-app-link="/login" href="#" data-i18n="nav.login">Sign in</a></li>
         </ul>
       </nav>
 
@@ -92,6 +96,10 @@
           <span aria-hidden="true" data-theme-icon>🌙</span>
         </button>
 
+        <!-- Quien ya tiene cuenta no tenia como entrar desde aqui: solo habia
+             botones de registro. -->
+        <a class="btn btn-text nav-login" data-app-link="/login" href="#"
+           data-i18n="nav.login">Sign in</a>
         <a class="btn btn-filled" data-app-link="/register" href="#"
            data-i18n="nav.cta">Start free</a>
       </div>
@@ -506,6 +514,43 @@
       </div>
     </section>
 
+    <!-- =============================================================== app -->
+    <!-- La app movil se publicaba en GitHub y Firebase, pero desde la pagina
+         del producto no habia forma de llegar a ella. -->
+    <section id="app" aria-labelledby="appTitle">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker" data-i18n="app.kicker">Mobile app</span>
+          <h2 id="appTitle" data-i18n="app.title">Your sites in your pocket</h2>
+          <p class="lead" data-i18n="app.sub">The Android app shows the same account as the web: the demand of each site, the alerts and the readings, wherever you are.</p>
+        </div>
+
+        <div class="card-grid app-grid">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">📲</div>
+            <h3 data-i18n="app.d1t">Download the APK</h3>
+            <p data-i18n="app.d1d">The latest version, built from the project on every update. On Android, allow installing apps from your browser when asked.</p>
+            <a class="btn btn-filled" href="https://github.com/SEMS-Emergentes/SEMS-Mobile-App/releases/download/apk-latest/sems.apk"
+               data-i18n="app.d1b">Download for Android</a>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🧪</div>
+            <h3 data-i18n="app.d2t">Join as a tester</h3>
+            <p data-i18n="app.d2d">Sign up through Firebase App Distribution with your Google account and get every new version on your phone.</p>
+            <a class="btn btn-outlined" href="https://appdistribution.firebase.dev/i/7606c1a1bf74bc9f" rel="noopener" target="_blank"
+               data-i18n="app.d2b">Get the invitation</a>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🔑</div>
+            <h3 data-i18n="app.d3t">Same account everywhere</h3>
+            <p data-i18n="app.d3d">Create your account on the web and sign in to the app with the same email. Your sites, meters and alerts are already there.</p>
+            <a class="btn btn-outlined" data-app-link="/register" href="#"
+               data-i18n="app.d3b">Create my account</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- =============================================================== cta -->
     <section class="cta-band" aria-labelledby="ctaTitle">
       <div class="container">
@@ -539,6 +584,7 @@
             <li><a href="#how" data-i18n="nav.how">How it works</a></li>
             <li><a href="#features" data-i18n="nav.features">Features</a></li>
             <li><a href="#pricing" data-i18n="nav.plans">Plans</a></li>
+            <li><a href="#app" data-i18n="nav.app">Mobile app</a></li>
             <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           </ul>
         </nav>
