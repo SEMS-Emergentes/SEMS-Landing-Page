@@ -1,10 +1,10 @@
 /* ==========================================================================
    Translations.
 
-   English (en-US) is the default language of the product, so it is also what
-   is written directly in index.html: if this file fails to load the page is
-   still readable. Latin American Spanish (es-419) is applied on top by
-   replacing the text of every element carrying data-i18n.
+   Latin American Spanish (es-419) is the default language of the product and
+   English (en-US) the alternative. index.html carries the English text so the
+   page is still readable if this file fails to load; the chosen language is
+   applied on top by replacing the text of every element carrying data-i18n.
 
    An element may also translate an attribute instead of its text, by adding
    data-i18n-attr with the attribute name (used for aria-label and for the
@@ -28,6 +28,20 @@ window.SEMS_I18N = {
     "nav.plans": "Plans",
     "nav.faq": "FAQ",
     "nav.cta": "Start free",
+    "nav.login": "Sign in",
+    "nav.app": "Mobile app",
+    "app.kicker": "Mobile app",
+    "app.title": "Your sites in your pocket",
+    "app.sub": "The Android app shows the same account as the web: the demand of each site, the alerts and the readings, wherever you are.",
+    "app.d1t": "Download the APK",
+    "app.d1d": "The latest version, built from the project on every update. On Android, allow installing apps from your browser when asked.",
+    "app.d1b": "Download for Android",
+    "app.d2t": "Join as a tester",
+    "app.d2d": "Sign up through Firebase App Distribution with your Google account and get every new version on your phone.",
+    "app.d2b": "Get the invitation",
+    "app.d3t": "Same account everywhere",
+    "app.d3d": "Create your account on the web and sign in to the app with the same email. Your sites, meters and alerts are already there.",
+    "app.d3b": "Create my account",
 
     "hero.badge": "Real-time monitoring · Peak-demand alerts",
     "hero.title.a": "Stop paying for demand peaks",
@@ -208,6 +222,20 @@ window.SEMS_I18N = {
     "nav.plans": "Planes",
     "nav.faq": "Preguntas",
     "nav.cta": "Empezar gratis",
+    "nav.login": "Iniciar sesión",
+    "nav.app": "App móvil",
+    "app.kicker": "App móvil",
+    "app.title": "Tus locales en el bolsillo",
+    "app.sub": "La app para Android muestra la misma cuenta que la web: la demanda de cada local, las alertas y las lecturas, estés donde estés.",
+    "app.d1t": "Descarga el APK",
+    "app.d1d": "La última versión, compilada desde el proyecto en cada actualización. En Android, permite instalar apps desde tu navegador cuando te lo pida.",
+    "app.d1b": "Descargar para Android",
+    "app.d2t": "Únete como evaluador",
+    "app.d2d": "Inscríbete en Firebase App Distribution con tu cuenta de Google y recibe cada versión nueva en tu teléfono.",
+    "app.d2b": "Recibir la invitación",
+    "app.d3t": "La misma cuenta en todos lados",
+    "app.d3d": "Crea tu cuenta en la web e inicia sesión en la app con el mismo correo. Tus locales, medidores y alertas ya están ahí.",
+    "app.d3b": "Crear mi cuenta",
 
     "hero.badge": "Monitoreo en tiempo real · Alertas de demanda",
     "hero.title.a": "Deja de pagar picos de demanda",

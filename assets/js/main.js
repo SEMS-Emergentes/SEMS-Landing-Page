@@ -5,8 +5,10 @@
 (function () {
   "use strict";
 
-  var DEFAULT_LANG = "en-US";           // default language of every product
-  var ALT_LANG     = "es-419";
+  // El producto es para comercios peruanos: el espanol es el idioma por
+  // defecto y el ingles queda para quien lo pida (navegador o selector).
+  var DEFAULT_LANG = "es-419";
+  var ALT_LANG     = "en-US";
   var dict         = window.SEMS_I18N || {};
   var html         = document.documentElement;
 
@@ -46,7 +48,7 @@
     // The button shows the language it switches TO, not the current one.
     var other = lang === DEFAULT_LANG ? ALT_LANG : DEFAULT_LANG;
     document.querySelectorAll("[data-lang-label]").forEach(function (el) {
-      el.textContent = other === ALT_LANG ? "ES" : "EN";
+      el.textContent = other.indexOf("es") === 0 ? "ES" : "EN";
     });
 
     remember("sems-lang", lang);
@@ -54,9 +56,9 @@
 
   var currentLang = recall("sems-lang");
   if (currentLang !== DEFAULT_LANG && currentLang !== ALT_LANG) {
-    // No stored choice: honour the browser only when it asks for Spanish.
+    // Sin eleccion guardada: ingles solo si el navegador lo pide.
     var nav = (navigator.language || "").toLowerCase();
-    currentLang = nav.indexOf("es") === 0 ? ALT_LANG : DEFAULT_LANG;
+    currentLang = nav.indexOf("en") === 0 ? ALT_LANG : DEFAULT_LANG;
   }
   applyLang(currentLang);
 
