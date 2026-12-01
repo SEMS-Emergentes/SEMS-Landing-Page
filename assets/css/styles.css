@@ -342,6 +342,9 @@ section { padding-block: clamp(56px, 8vw, 104px); }
 
 .header-actions { display: flex; align-items: center; gap: 8px; }
 
+/* En espanol las etiquetas son mas largas y se partian en dos lineas. */
+.primary-nav a, .header-actions .btn { white-space: nowrap; }
+
 .nav-toggle { display: none; }
 
 /* ------------------------------------------------------------------ hero */
@@ -497,6 +500,15 @@ section { padding-block: clamp(56px, 8vw, 104px); }
 .card:hover { box-shadow: var(--md-elev-2); transform: translateY(-2px); }
 .card h3 { margin-bottom: 8px; }
 .card p:last-child { margin-bottom: 0; }
+
+/* Tarjetas de descarga: el boton queda al pie aunque el texto mida distinto. */
+.app-grid .card { display: flex; flex-direction: column; }
+.app-grid .card .btn { margin-top: auto; align-self: flex-start; }
+.app-grid .card p { margin-bottom: 20px; }
+
+/* El acceso a "Iniciar sesion" del menu solo hace falta en movil: en
+   escritorio esta junto al boton de registro. */
+.nav-only-mobile { display: none; }
 
 .card-icon {
   display: grid; place-items: center;
@@ -664,7 +676,9 @@ section { padding-block: clamp(56px, 8vw, 104px); }
 .reveal.is-visible { opacity: 1; transform: none; }
 
 /* ------------------------------------------------------------- responsive */
-@media (max-width: 860px) {
+/* El menu pasa a hamburguesa antes que a 860px: con "App movil" e "Iniciar
+   sesion" la barra en espanol ya no entra por debajo de ~1180px. */
+@media (max-width: 1180px) {
   .nav-toggle { display: inline-flex; order: 3; }
   .primary-nav {
     order: 4;
@@ -679,6 +693,7 @@ section { padding-block: clamp(56px, 8vw, 104px); }
   .header-inner { flex-wrap: wrap; }
   .header-actions { margin-left: auto; }
   .header-actions .btn { display: none; }
+  .nav-only-mobile { display: list-item; }
 }
 
 /* Respect the user's motion preference — a11y. */
